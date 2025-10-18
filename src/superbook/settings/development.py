@@ -45,3 +45,5 @@ INTERNAL_IPS = [
 ]
 
 ALLOWED_HOSTS = INTERNAL_IPS
+
+DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
